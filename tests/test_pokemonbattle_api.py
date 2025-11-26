@@ -3,10 +3,8 @@ import requests
 import pytest
 import random
 
-BASE_URL = "https://api.pokemonbattle.ru/v2/"
-trainer_token = "cda0b41948f9b916f6b81b38144466d4"
-headers = {'trainer_token': trainer_token,
-                   'Content-Type': 'application/json'}
+from config.api_config import BASE_URL, headers
+from data.api_constants import trainer_id
 
 
 class TestGetTrainers:
@@ -37,7 +35,6 @@ class TestGetTrainers:
 
     def test__get_trainers_id_valid(self):
 
-        trainer_id = 48786
         response = self.session.get(f"{BASE_URL + 'trainers'}/{trainer_id}")
 
 
@@ -46,13 +43,32 @@ class TestGetTrainers:
         assert response['id'] == str(trainer_id)
 
 
+    @pytest.mark.negative
     def test__get_trainers_id_invalid(self):
 
-        trainer_id = 9999999999
-        response = self.session.get(f"{BASE_URL + 'trainers'}/{trainer_id}")
+        trainer_id_invalid = 9999999999
+        response = self.session.get(f"{BASE_URL + 'trainers'}/{trainer_id_invalid}")
 
         assert response.status_code == 404, f"Ожидали 404, вернулся {response.status_code}"
         assert response.json()['message'] == 'Тренер отсутствует'
+
+
+    @pytest.mark.negative
+    def test_invalid_city_filter(self):
+        params = {'city': 'INVALID_CITY_123'}
+        response = self.session.get(BASE_URL + 'trainers', params=params)
+
+        assert response.status_code == 200, f"Ожидали 200, вернулся {response.status_code}"
+
+        body = response.json()
+
+        assert 'data' in body, "Ответ должен содержать поле data"
+        assert isinstance(body['data'],
+                          str), f"Для несуществующего города ожидалась строка, получили: {type(body['data'])}"
+
+        expected_message = "Тренеры не найдены"
+        assert body['data'] == expected_message, f"Ожидали сообщение '{expected_message}', получили '{body['data']}'"
+
 
 
 
@@ -144,7 +160,7 @@ class TestPokemons:
         return None
 
 
-
+    @pytest.mark.skip("Задание 2.3")
     def test__patch_pokemons_name(self):
         pokemon_id = self.create_pokemons()
         random_name = random.choices(string.ascii_letters, k=5)
