@@ -4,4 +4,7 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+allure-report
+allure-results
+pokemon_report.zip
 
