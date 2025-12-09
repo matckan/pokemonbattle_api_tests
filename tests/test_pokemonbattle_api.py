@@ -1,4 +1,6 @@
 import string
+from ast import Param
+
 import allure
 import requests
 import pytest
@@ -275,3 +277,58 @@ class TestAchievements:
             error = error_list[0]
             assert error['type'] == 'bool_parsing'
             assert error['msg'] == 'Input should be a valid boolean, unable to interpret input'
+
+
+@allure.suite("Тесты на прохождение битвы покемонов")
+class TestBattlePokemons:
+    @allure.title("Битва покемонов: успешное прохождение")
+    def test_run_battle_success(self, prepare_and_clear_battle, api_client):
+        with allure.step("Находим соперника"):
+            response_ready_for_battle = api_client.get(
+                BASE_URL + 'pokemons',
+                params={"in_pokeball": 1}
+            )
+            assert response_ready_for_battle.status_code == 200
+            body = response_ready_for_battle.json()
+            suitable_pokemons = [x for x in body["data"] if x["trainer_id"] != str(trainer_id)]
+            enemy_pokemon_id = suitable_pokemons[0]["id"]
+        with allure.step("Проводим битву"):
+            response_battle = api_client.post(BASE_URL + 'battle', headers=headers,
+                                               json={
+                                                      "attacking_pokemon": prepare_and_clear_battle,
+                                                      "defending_pokemon": enemy_pokemon_id
+                                                    }
+                                               )
+            if response_battle.status_code == 400:
+                error_data = response_battle.json()
+                error_message = error_data.get("message", "")
+
+                if "лимит боёв исчерпан" in error_message.lower():
+                    pytest.skip(f"Достигнут дневной лимит битв: {error_message}")
+                else:
+                    raise AssertionError(f"Ошибка битвы (400): {error_message}")
+            assert response_battle.status_code == 200
+            battle_result = response_battle.json()
+            assert battle_result["message"] == "Битва проведена"
+            assert "message" in battle_result, "В ответе нет ключа 'message'"
+            assert "result" in battle_result, "В ответе нет ключа 'result'"
+            battle_message_result = battle_result["result"]
+            print(f"Результат: {battle_message_result}")
+        with allure.step("Анализируем результат битвы"):
+            if "победил" in battle_message_result:
+                print("Наш покемон ПОБЕДИЛ в битве!")
+                allure.attach("Результат: ПОБЕДА", name="Результат битвы",
+                              attachment_type=allure.attachment_type.TEXT)
+
+            elif "проиграл" in battle_message_result:
+                print("Наш покемон ПРОИГРАЛ в битве")
+                allure.attach("Результат: ПОРАЖЕНИЕ", name="Результат битвы",
+                              attachment_type=allure.attachment_type.TEXT)
+
+                params = {"trainer_id" : trainer_id, "pokemon_id": prepare_and_clear_battle}
+                response = api_client.get(BASE_URL + 'pokemons', params=params)
+                pokemon = response.json()["data"][0]
+
+                assert pokemon["in_pokeball"] == 0, "Должен выйти из покебола"
+                assert pokemon["status"] == 0, "Должен быть нокаутирован"
+

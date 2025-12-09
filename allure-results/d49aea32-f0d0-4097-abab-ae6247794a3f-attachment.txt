@@ -1,0 +1,866 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/trainers?city=%D0%A1%D0%9F%D0%91&sort=desc_level
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive"
+}
+
+Response:
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 07 Dec 2025 09:37:03 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "11642",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "f0f0d421247f2932f34e8475133cf2e5"
+}
+Body: {
+    "status": "success",
+    "data": [
+        {
+            "id": "41942",
+            "trainer_name": "SlaveMaster",
+            "level": "5",
+            "pokemons": [
+                84
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 5,
+            "city": "СПб"
+        },
+        {
+            "id": "33130",
+            "trainer_name": "Тэффи и Таффи",
+            "level": "5",
+            "pokemons": [
+                34
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПБ"
+        },
+        {
+            "id": "42610",
+            "trainer_name": "Владислав1844",
+            "level": "5",
+            "pokemons": [
+                61
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 3,
+            "city": "СПБ"
+        },
+        {
+            "id": "33131",
+            "trainer_name": "Майя",
+            "level": "5",
+            "pokemons": [
+                56
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 3,
+            "city": "СПБ"
+        },
+        {
+            "id": "6167",
+            "trainer_name": "Булат",
+            "level": "5",
+            "pokemons": [
+                27
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПБ"
+        },
+        {
+            "id": "29008",
+            "trainer_name": "PoulWall",
+            "level": "5",
+            "pokemons": [
+                836
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": true,
+            "premium_duration": 61,
+            "avatar_id": 1,
+            "city": "СПБ"
+        },
+        {
+            "id": "40977",
+            "trainer_name": "Инструктор",
+            "level": "5",
+            "pokemons": [
+                22
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПб"
+        },
+        {
+            "id": "33751",
+            "trainer_name": "Sophi",
+            "level": "5",
+            "pokemons": [
+                17
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 12,
+            "city": "СПБ"
+        },
+        {
+            "id": "26007",
+            "trainer_name": "Evgen",
+            "level": "5",
+            "pokemons": [
+                18
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 9,
+            "city": "СПб"
+        },
+        {
+            "id": "32967",
+            "trainer_name": "Пумба2134",
+            "level": "5",
+            "pokemons": [
+                28
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 11,
+            "city": "СПБ"
+        },
+        {
+            "id": "29577",
+            "trainer_name": "Харлюша",
+            "level": "5",
+            "pokemons": [
+                27
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПБ"
+        },
+        {
+            "id": "23119",
+            "trainer_name": "KaterW",
+            "level": "5",
+            "pokemons": [
+                34
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПб"
+        },
+        {
+            "id": "32540",
+            "trainer_name": "jaina proudmoure",
+            "level": "5",
+            "pokemons": [
+                27
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПб"
+        },
+        {
+            "id": "4245",
+            "trainer_name": "Dash",
+            "level": "5",
+            "pokemons": [
+                52
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПб"
+        },
+        {
+            "id": "33311",
+            "trainer_name": "Наталья",
+            "level": "5",
+            "pokemons": [
+                38
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПб"
+        },
+        {
+            "id": "7445",
+            "trainer_name": "Енот Компот",
+            "level": "4",
+            "pokemons": [
+                25
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "СПБ"
+        },
+        {
+            "id": "43788",
+            "trainer_name": "Трен",
+            "level": "2",
+            "pokemons": [
+                14
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 4,
+            "city": "спб"
+        },
+        {
+            "id": "41158",
+            "trainer_name": "Атилла",
+            "level": "2",
+            "pokemons": [
+                6
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "СПб"
+        },
+        {
+            "id": "21915",
+            "trainer_name": "Сигмабой",
+            "level": "2",
+            "pokemons": [
+                24
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 11,
+            "city": "СПб"
+        },
+        {
+            "id": "40619",
+            "trainer_name": "аня",
+            "level": "1",
+            "pokemons": [
+                1
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 9,
+            "city": "спб"
+        },
+        {
+            "id": "4513",
+            "trainer_name": "gep",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 10,
+            "city": "спб"
+        },
+        {
+            "id": "12023",
+            "trainer_name": "Анютка",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПБ"
+        },
+        {
+            "id": "4434",
+            "trainer_name": "Наталья",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Спб"
+        },
+        {
+            "id": "4817",
+            "trainer_name": "OI OI OI",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПБ"
+        },
+        {
+            "id": "43100",
+            "trainer_name": "Влада",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 9,
+            "city": "Спб"
+        },
+        {
+            "id": "14865",
+            "trainer_name": "Имя тренера",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 4,
+            "city": "СПб"
+        },
+        {
+            "id": "46651",
+            "trainer_name": "Sem",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Спб"
+        },
+        {
+            "id": "4972",
+            "trainer_name": "Коляков Зенит",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 10,
+            "city": "СПБ"
+        },
+        {
+            "id": "10039",
+            "trainer_name": "rooppert",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 12,
+            "city": "СПб"
+        },
+        {
+            "id": "4488",
+            "trainer_name": "Артём",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 7,
+            "city": "СПб"
+        },
+        {
+            "id": "4433",
+            "trainer_name": "Madam",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПб"
+        },
+        {
+            "id": "4715",
+            "trainer_name": "ARSENTIY",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "Спб"
+        },
+        {
+            "id": "9052",
+            "trainer_name": "Максим",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "СПБ"
+        },
+        {
+            "id": "4120",
+            "trainer_name": "Лопости",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Спб"
+        },
+        {
+            "id": "16163",
+            "trainer_name": "Slava",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 11,
+            "city": "СПБ"
+        },
+        {
+            "id": "37143",
+            "trainer_name": "АННА",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 7,
+            "city": "СПБ"
+        },
+        {
+            "id": "4538",
+            "trainer_name": "Aykavu",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПБ"
+        },
+        {
+            "id": "22781",
+            "trainer_name": "Ампутатор",
+            "level": "1",
+            "pokemons": [
+                6
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Спб"
+        },
+        {
+            "id": "4118",
+            "trainer_name": "Луиджи",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 9,
+            "city": "СПБ"
+        },
+        {
+            "id": "9783",
+            "trainer_name": "Миша",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 12,
+            "city": "Спб"
+        },
+        {
+            "id": "4064",
+            "trainer_name": "Панда",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 5,
+            "city": "СПб"
+        },
+        {
+            "id": "4466",
+            "trainer_name": "dagva",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 12,
+            "city": "спб"
+        },
+        {
+            "id": "24145",
+            "trainer_name": "Lusa123",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "СПб"
+        },
+        {
+            "id": "27640",
+            "trainer_name": "Obeliska",
+            "level": "1",
+            "pokemons": [
+                62
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "СПб"
+        },
+        {
+            "id": "12339",
+            "trainer_name": "Elena",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПб"
+        },
+        {
+            "id": "37088",
+            "trainer_name": "Маша",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 3,
+            "city": "СПБ"
+        },
+        {
+            "id": "4832",
+            "trainer_name": "OI OI OI",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 4,
+            "city": "СПБ"
+        },
+        {
+            "id": "4239",
+            "trainer_name": "Катюша",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 5,
+            "city": "СПб"
+        },
+        {
+            "id": "4096",
+            "trainer_name": "Игорь",
+            "level": "1",
+            "pokemons": [
+                7
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 10,
+            "city": "СПб"
+        },
+        {
+            "id": "12804",
+            "trainer_name": "Нюрба",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 9,
+            "city": "СПб"
+        },
+        {
+            "id": "6345",
+            "trainer_name": "Veronika Pokemons",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "СПб"
+        },
+        {
+            "id": "34201",
+            "trainer_name": "Минотавр",
+            "level": "1",
+            "pokemons": [
+                4
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Спб"
+        },
+        {
+            "id": "44018",
+            "trainer_name": "SashaN",
+            "level": "1",
+            "pokemons": [
+                1
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 7,
+            "city": "СПб"
+        },
+        {
+            "id": "41898",
+            "trainer_name": "Андрюха",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "СПб"
+        },
+        {
+            "id": "4999",
+            "trainer_name": "ishenmue87",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 1,
+            "city": "Спб"
+        },
+        {
+            "id": "10186",
+            "trainer_name": "Владимир",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 9,
+            "city": "СПб"
+        },
+        {
+            "id": "12177",
+            "trainer_name": "Tutioslava",
+            "level": "1",
+            "pokemons": [
+                1
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": true,
+            "premium_duration": 588,
+            "avatar_id": 2,
+            "city": "СПб"
+        },
+        {
+            "id": "41724",
+            "trainer_name": "Мамина радость",
+            "level": "1",
+            "pokemons": [
+                8
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 2,
+            "city": "СПБ"
+        },
+        {
+            "id": "37089",
+            "trainer_name": "Оля",
+            "level": "1",
+            "pokemons": [
+                0
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 10,
+            "city": "СПБ"
+        },
+        {
+            "id": "48786",
+            "trainer_name": "BoxRaw",
+            "level": "1",
+            "pokemons": [
+                39
+            ],
+            "pokemons_in_pokeballs": [],
+            "get_history_battle": "0",
+            "is_premium": false,
+            "premium_duration": 0,
+            "avatar_id": 7,
+            "city": "Спб"
+        }
+    ],
+    "next_page": true
+}

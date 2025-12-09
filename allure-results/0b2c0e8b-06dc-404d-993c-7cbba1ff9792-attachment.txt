@@ -1,0 +1,1894 @@
+Request:
+URL: https://api.pokemonbattle.ru/v2/battle
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "cda0b41948f9b916f6b81b38144466d4",
+    "Content-Type": "application/json"
+}
+
+Response:
+Status code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Sun, 07 Dec 2025 09:37:04 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "28863",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "443ed061fd8d4f7d4325b149b3d974a5"
+}
+Body: {
+    "status": "success",
+    "data": [
+        {
+            "id": "530010",
+            "date": "2025-12-07 09:33:41+00:00",
+            "winner": "654370",
+            "loser": "654362",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654362",
+            "trainer_winner_id": "48905",
+            "trainer_loser_id": "33560",
+            "winner_pokemon": {
+                "id": 654370,
+                "name": "grotle",
+                "stage": "1",
+                "photo_id": 240,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "48905",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 654362,
+                "name": "persian",
+                "stage": "1",
+                "photo_id": 901,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "530009",
+            "date": "2025-12-07 09:23:39+00:00",
+            "winner": "654372",
+            "loser": "654365",
+            "loser_attack": "4",
+            "winner_attack": "1",
+            "attacking_pok_id": "654365",
+            "trainer_winner_id": "48905",
+            "trainer_loser_id": "33560",
+            "winner_pokemon": {
+                "id": 654372,
+                "name": "aipom",
+                "stage": "1",
+                "photo_id": 785,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "48905",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 654365,
+                "name": "kingdra",
+                "stage": "2",
+                "photo_id": 829,
+                "attack": 4,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "530008",
+            "date": "2025-12-07 09:21:14+00:00",
+            "winner": "654374",
+            "loser": "654367",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654374",
+            "trainer_winner_id": "47137",
+            "trainer_loser_id": "48905",
+            "winner_pokemon": {
+                "id": 654374,
+                "name": "Bell",
+                "stage": "1",
+                "photo_id": 612,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "47137",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 654367,
+                "name": "farigiraf",
+                "stage": "1",
+                "photo_id": 1002,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48905",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "530007",
+            "date": "2025-12-07 09:13:39+00:00",
+            "winner": "654365",
+            "loser": "654371",
+            "loser_attack": "1",
+            "winner_attack": "3",
+            "attacking_pok_id": "654365",
+            "trainer_winner_id": "33560",
+            "trainer_loser_id": "48905",
+            "winner_pokemon": {
+                "id": 654365,
+                "name": "kingdra",
+                "stage": "2",
+                "photo_id": 829,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654371,
+                "name": "lurantis",
+                "stage": "1",
+                "photo_id": 822,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48905",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "530006",
+            "date": "2025-12-07 09:03:38+00:00",
+            "winner": "654365",
+            "loser": "654368",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "654365",
+            "trainer_winner_id": "33560",
+            "trainer_loser_id": "48905",
+            "winner_pokemon": {
+                "id": 654365,
+                "name": "kingdra",
+                "stage": "2",
+                "photo_id": 829,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654368,
+                "name": "druddigon",
+                "stage": "1",
+                "photo_id": 865,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48905",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "530005",
+            "date": "2025-12-07 08:53:37+00:00",
+            "winner": "654365",
+            "loser": "654369",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654365",
+            "trainer_winner_id": "33560",
+            "trainer_loser_id": "48905",
+            "winner_pokemon": {
+                "id": 654365,
+                "name": "kingdra",
+                "stage": "2",
+                "photo_id": 829,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654369,
+                "name": "swalot",
+                "stage": "1",
+                "photo_id": 652,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48905",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "530004",
+            "date": "2025-12-07 08:33:35+00:00",
+            "winner": "654334",
+            "loser": "654212",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654212",
+            "trainer_winner_id": "47743",
+            "trainer_loser_id": "33560",
+            "winner_pokemon": {
+                "id": 654334,
+                "name": "whirlipede",
+                "stage": "1",
+                "photo_id": 980,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "47743",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 654212,
+                "name": "donphan",
+                "stage": "1",
+                "photo_id": 285,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "530003",
+            "date": "2025-12-07 08:25:22+00:00",
+            "winner": "654244",
+            "loser": "654361",
+            "loser_attack": "2",
+            "winner_attack": "2",
+            "attacking_pok_id": "654361",
+            "trainer_winner_id": "46846",
+            "trainer_loser_id": "46851",
+            "winner_pokemon": {
+                "id": 654244,
+                "name": "крик",
+                "stage": "2",
+                "photo_id": 958,
+                "attack": 2,
+                "status": 1,
+                "trainer_id": "46846",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 654361,
+                "name": "Onie",
+                "stage": "1",
+                "photo_id": 859,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "46851",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "530002",
+            "date": "2025-12-07 08:25:16+00:00",
+            "winner": "654361",
+            "loser": "654311",
+            "loser_attack": "4",
+            "winner_attack": "1",
+            "attacking_pok_id": "654361",
+            "trainer_winner_id": "46851",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654361,
+                "name": "Onie",
+                "stage": "1",
+                "photo_id": 859,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "46851",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654311,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 4,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "530001",
+            "date": "2025-12-07 08:23:34+00:00",
+            "winner": "654360",
+            "loser": "654213",
+            "loser_attack": "3",
+            "winner_attack": "1",
+            "attacking_pok_id": "654213",
+            "trainer_winner_id": "46383",
+            "trainer_loser_id": "33560",
+            "winner_pokemon": {
+                "id": 654360,
+                "name": "absol",
+                "stage": "1",
+                "photo_id": 35,
+                "attack": 1,
+                "status": 1,
+                "trainer_id": "46383",
+                "in_pokeball": 1
+            },
+            "loser_pokemon": {
+                "id": 654213,
+                "name": "grubbin",
+                "stage": "2",
+                "photo_id": 62,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "530000",
+            "date": "2025-12-07 06:53:28+00:00",
+            "winner": "654213",
+            "loser": "654315",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "654213",
+            "trainer_winner_id": "33560",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654213,
+                "name": "grubbin",
+                "stage": "2",
+                "photo_id": 62,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "33560",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654315,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529999",
+            "date": "2025-12-07 06:51:02+00:00",
+            "winner": "654311",
+            "loser": "654314",
+            "loser_attack": "1",
+            "winner_attack": "3",
+            "attacking_pok_id": "654311",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654311,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654314,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529998",
+            "date": "2025-12-07 06:51:01+00:00",
+            "winner": "654311",
+            "loser": "654313",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "654311",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654311,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654313,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529997",
+            "date": "2025-12-07 06:51:00+00:00",
+            "winner": "654311",
+            "loser": "654312",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654311",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654311,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654312,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529996",
+            "date": "2025-12-07 06:50:57+00:00",
+            "winner": "654310",
+            "loser": "654309",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654309",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654310,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654309,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529995",
+            "date": "2025-12-07 06:50:55+00:00",
+            "winner": "654308",
+            "loser": "654307",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654307",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654308,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654307,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529994",
+            "date": "2025-12-07 06:50:52+00:00",
+            "winner": "654306",
+            "loser": "654302",
+            "loser_attack": "4",
+            "winner_attack": "1",
+            "attacking_pok_id": "654302",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654306,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654302,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 4,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529993",
+            "date": "2025-12-07 06:50:51+00:00",
+            "winner": "654302",
+            "loser": "654305",
+            "loser_attack": "1",
+            "winner_attack": "3",
+            "attacking_pok_id": "654302",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654302,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654305,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529992",
+            "date": "2025-12-07 06:50:50+00:00",
+            "winner": "654302",
+            "loser": "654304",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "654302",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654302,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654304,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529991",
+            "date": "2025-12-07 06:50:49+00:00",
+            "winner": "654302",
+            "loser": "654303",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654302",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654302,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654303,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529990",
+            "date": "2025-12-07 06:50:46+00:00",
+            "winner": "654301",
+            "loser": "654300",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654300",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654301,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654300,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529989",
+            "date": "2025-12-07 06:50:44+00:00",
+            "winner": "654299",
+            "loser": "654298",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654298",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654299,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654298,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529988",
+            "date": "2025-12-07 06:50:41+00:00",
+            "winner": "654297",
+            "loser": "654295",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "654295",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654297,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654295,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529987",
+            "date": "2025-12-07 06:50:40+00:00",
+            "winner": "654295",
+            "loser": "654296",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654295",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654295,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654296,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529986",
+            "date": "2025-12-07 06:50:37+00:00",
+            "winner": "654294",
+            "loser": "654292",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "654292",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654294,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654292,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529985",
+            "date": "2025-12-07 06:50:36+00:00",
+            "winner": "654292",
+            "loser": "654293",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654292",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654292,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654293,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529984",
+            "date": "2025-12-07 06:50:34+00:00",
+            "winner": "654291",
+            "loser": "654289",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "654289",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654291,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654289,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529983",
+            "date": "2025-12-07 06:50:32+00:00",
+            "winner": "654289",
+            "loser": "654290",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654289",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654289,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654290,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529982",
+            "date": "2025-12-07 06:50:30+00:00",
+            "winner": "654288",
+            "loser": "654287",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654287",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654288,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654287,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529981",
+            "date": "2025-12-07 06:50:28+00:00",
+            "winner": "654286",
+            "loser": "654276",
+            "loser_attack": "7",
+            "winner_attack": "1",
+            "attacking_pok_id": "654276",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654286,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654276,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529980",
+            "date": "2025-12-07 06:50:26+00:00",
+            "winner": "654276",
+            "loser": "654285",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654276",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654276,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654285,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529979",
+            "date": "2025-12-07 06:50:25+00:00",
+            "winner": "654276",
+            "loser": "654284",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654276",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654276,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654284,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529978",
+            "date": "2025-12-07 06:50:24+00:00",
+            "winner": "654276",
+            "loser": "654283",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654276",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654276,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654283,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529977",
+            "date": "2025-12-07 06:50:23+00:00",
+            "winner": "654276",
+            "loser": "654282",
+            "loser_attack": "1",
+            "winner_attack": "6",
+            "attacking_pok_id": "654276",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654276,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 6,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654282,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529976",
+            "date": "2025-12-07 06:50:21+00:00",
+            "winner": "654276",
+            "loser": "654281",
+            "loser_attack": "1",
+            "winner_attack": "5",
+            "attacking_pok_id": "654276",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654276,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 5,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654281,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529975",
+            "date": "2025-12-07 06:50:20+00:00",
+            "winner": "654276",
+            "loser": "654280",
+            "loser_attack": "1",
+            "winner_attack": "4",
+            "attacking_pok_id": "654276",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654276,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 4,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654280,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529974",
+            "date": "2025-12-07 06:50:19+00:00",
+            "winner": "654276",
+            "loser": "654279",
+            "loser_attack": "1",
+            "winner_attack": "3",
+            "attacking_pok_id": "654276",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654276,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654279,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529973",
+            "date": "2025-12-07 06:50:17+00:00",
+            "winner": "654276",
+            "loser": "654278",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "654276",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654276,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654278,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529972",
+            "date": "2025-12-07 06:50:16+00:00",
+            "winner": "654276",
+            "loser": "654277",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654276",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654276,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654277,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529971",
+            "date": "2025-12-07 06:50:14+00:00",
+            "winner": "654275",
+            "loser": "654273",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "654273",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654275,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654273,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529970",
+            "date": "2025-12-07 06:50:13+00:00",
+            "winner": "654273",
+            "loser": "654274",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654273",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654273,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654274,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529969",
+            "date": "2025-12-07 06:50:10+00:00",
+            "winner": "654272",
+            "loser": "654269",
+            "loser_attack": "3",
+            "winner_attack": "1",
+            "attacking_pok_id": "654269",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654272,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654269,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529968",
+            "date": "2025-12-07 06:50:09+00:00",
+            "winner": "654269",
+            "loser": "654271",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "654269",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654269,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654271,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529967",
+            "date": "2025-12-07 06:50:08+00:00",
+            "winner": "654269",
+            "loser": "654270",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654269",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654269,
+                "name": "Куагмаер",
+                "stage": "2",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654270,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529966",
+            "date": "2025-12-07 06:50:05+00:00",
+            "winner": "654268",
+            "loser": "654253",
+            "loser_attack": "7",
+            "winner_attack": "1",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654268,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529965",
+            "date": "2025-12-07 06:50:04+00:00",
+            "winner": "654253",
+            "loser": "654267",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654267,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529964",
+            "date": "2025-12-07 06:50:03+00:00",
+            "winner": "654253",
+            "loser": "654266",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654266,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529963",
+            "date": "2025-12-07 06:50:01+00:00",
+            "winner": "654253",
+            "loser": "654265",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654265,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529962",
+            "date": "2025-12-07 06:50:00+00:00",
+            "winner": "654253",
+            "loser": "654264",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654264,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529961",
+            "date": "2025-12-07 06:49:59+00:00",
+            "winner": "654253",
+            "loser": "654263",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654263,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529960",
+            "date": "2025-12-07 06:49:58+00:00",
+            "winner": "654253",
+            "loser": "654262",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654262,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529959",
+            "date": "2025-12-07 06:49:56+00:00",
+            "winner": "654253",
+            "loser": "654261",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654261,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529958",
+            "date": "2025-12-07 06:49:55+00:00",
+            "winner": "654253",
+            "loser": "654260",
+            "loser_attack": "1",
+            "winner_attack": "7",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 7,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654260,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529957",
+            "date": "2025-12-07 06:49:54+00:00",
+            "winner": "654253",
+            "loser": "654259",
+            "loser_attack": "1",
+            "winner_attack": "6",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 6,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654259,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529956",
+            "date": "2025-12-07 06:49:53+00:00",
+            "winner": "654253",
+            "loser": "654258",
+            "loser_attack": "1",
+            "winner_attack": "5",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 5,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654258,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529955",
+            "date": "2025-12-07 06:49:51+00:00",
+            "winner": "654253",
+            "loser": "654257",
+            "loser_attack": "1",
+            "winner_attack": "4",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 4,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654257,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529954",
+            "date": "2025-12-07 06:49:50+00:00",
+            "winner": "654253",
+            "loser": "654256",
+            "loser_attack": "1",
+            "winner_attack": "3",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 3,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654256,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529953",
+            "date": "2025-12-07 06:49:49+00:00",
+            "winner": "654253",
+            "loser": "654255",
+            "loser_attack": "1",
+            "winner_attack": "2",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654255,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529952",
+            "date": "2025-12-07 06:49:48+00:00",
+            "winner": "654253",
+            "loser": "654254",
+            "loser_attack": "1",
+            "winner_attack": "1",
+            "attacking_pok_id": "654253",
+            "trainer_winner_id": "42467",
+            "trainer_loser_id": "48948",
+            "winner_pokemon": {
+                "id": 654253,
+                "name": "Куагмаер",
+                "stage": "3",
+                "photo_id": 906,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654254,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            }
+        },
+        {
+            "id": "529951",
+            "date": "2025-12-07 06:49:45+00:00",
+            "winner": "654252",
+            "loser": "654250",
+            "loser_attack": "2",
+            "winner_attack": "1",
+            "attacking_pok_id": "654250",
+            "trainer_winner_id": "48948",
+            "trainer_loser_id": "42467",
+            "winner_pokemon": {
+                "id": 654252,
+                "name": "322",
+                "stage": "1",
+                "photo_id": 905,
+                "attack": 1,
+                "status": 0,
+                "trainer_id": "48948",
+                "in_pokeball": 0
+            },
+            "loser_pokemon": {
+                "id": 654250,
+                "name": "Куагмаер",
+                "stage": "1",
+                "photo_id": 906,
+                "attack": 2,
+                "status": 0,
+                "trainer_id": "42467",
+                "in_pokeball": 0
+            }
+        }
+    ],
+    "next_page": true,
+    "pagination": {
+        "page": null,
+        "per_page": 60,
+        "total": 374372,
+        "total_pages": 6240
+    }
+}
