@@ -11,7 +11,8 @@
 - **data/** - тестовые данные и константы  
   - `api_constants.py` - константы (ID тренеров, ожидаемые значения)
 - **tests/** - тестовые сценарии
-  - `test_pokemonbattle_api.py` - основные тесты API
+  - `test_pokemonbattle_api.py` - основные тесты API pokemons
+    - `test_lavka_api.py` - тесты lavkaAPI на покупку премиум подписки
 - **helpers/** - вспомогательные функции
   - `file_helpers.py` - утилиты для работы с файлами
 - **schemas/** - JSON схемы для валидации

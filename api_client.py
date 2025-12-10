@@ -6,14 +6,22 @@ from requests import Session
 
 
 class ApiClient:
-    def __init__(self, session: Session):
+    def __init__(self, session: Session, base_url: str = ""):
         self.session = session
+        self.base_url = base_url.rstrip("/")
 
-    def _send(self, method: str, url: str, **kwargs):
+    def _build_url(self, endpoint: str) -> str:
+        if self.base_url and not endpoint.startswith(("http://", "https://")):
+            endpoint = endpoint.lstrip("/")
+            return f"{self.base_url}/{endpoint}"
+        return endpoint
+
+    def _send(self, method: str, endpoint: str, **kwargs):
+        full_url = self._build_url(endpoint)
+
         timestamp = time.time() + 5
-
         while time.time() < timestamp:
-            response = self.session.request(method=method, url=url, **kwargs)
+            response = self.session.request(method=method, url=full_url, **kwargs)
 
             if isinstance(response.request.body, bytes):
                 body = response.request.body.decode(encoding="utf-8")
@@ -59,18 +67,18 @@ class ApiClient:
 
         return response
 
-    @allure.step("GET {url}")
-    def get(self, url: str, **kwargs):
-        return self._send("GET", url, **kwargs)
+    @allure.step("GET {endpoint}")
+    def get(self, endpoint: str, **kwargs):
+        return self._send("GET", endpoint, **kwargs)
 
-    @allure.step("POST {url}")
-    def post(self, url: str, **kwargs):
-        return self._send("POST", url, **kwargs)
+    @allure.step("POST {endpoint}")
+    def post(self, endpoint: str, **kwargs):
+        return self._send("POST", endpoint, **kwargs)
 
-    @allure.step("PATCH {url}")
-    def patch(self, url: str, **kwargs):
-        return self._send("PATCH", url, **kwargs)
+    @allure.step("PATCH {endpoint}")
+    def patch(self, endpoint: str, **kwargs):
+        return self._send("PATCH", endpoint, **kwargs)
 
-    @allure.step("PUT {url}")
-    def put(self, url: str, **kwargs):
-        return self._send("PUT", url, **kwargs)
+    @allure.step("PUT {endpoint}")
+    def put(self, endpoint: str, **kwargs):
+        return self._send("PUT", endpoint, **kwargs)
