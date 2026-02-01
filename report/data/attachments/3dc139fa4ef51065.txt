@@ -1,0 +1,36 @@
+=== REQUEST ===
+URL: https://api.pokemonbattle.ru/v2/trainers/48786
+Method: GET
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive"
+}
+Body: No body
+
+=== RESPONSE ===
+Status Code: 200
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Tue, 09 Dec 2025 22:49:54 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "189",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "1169eaa5552f033ad15ccea6abf31208"
+}
+Body: {
+    "id": "48786",
+    "trainer_name": "BoxRaw",
+    "level": "5",
+    "pokemons": [
+        149
+    ],
+    "pokemons_in_pokeballs": [],
+    "get_history_battle": "0",
+    "is_premium": false,
+    "premium_duration": 0,
+    "avatar_id": 7,
+    "city": "Спб"
+}

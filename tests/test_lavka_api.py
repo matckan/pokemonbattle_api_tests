@@ -9,6 +9,7 @@ from api_client import ApiClient
 
 @allure.suite("Тест на happy path покупки премиум подписки")
 class TestLavkaApiHappyPath:
+    @pytest.mark.api
     @allure.title("Покупка премиум подписки")
     def test_happy_path(self, lavka_api_client: ApiClient, pokemon_api_client: ApiClient, premium_setup):
         response = lavka_api_client.post("payments", headers=headers, json=premium_setup)
@@ -52,6 +53,7 @@ class TestLavkaApiNoPayment:
         ("days", 0),
     ])
     @allure.title("Проверяем оплату с не валидными данными")
+    @pytest.mark.api
     def test_no_payment(self, lavka_api_client: ApiClient, pokemon_api_client: ApiClient, ensure_no_premium, auto_cancel_premium_after_test, valid_card, invalid_field, invalid_value):
         purchase_data = {
                           "order_type": "premium",

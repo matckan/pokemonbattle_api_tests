@@ -14,6 +14,7 @@ from api_client import ApiClient
 
 @allure.suite("Тесты на endpoint /trainers")
 class TestGetTrainers:
+    @pytest.mark.api
     def setup_method(self):
         self.session = requests.Session()
         self.api_client = ApiClient(self.session, base_url=POKEMON_API_URL)

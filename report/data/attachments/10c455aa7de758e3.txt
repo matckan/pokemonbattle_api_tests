@@ -1,0 +1,39 @@
+=== REQUEST ===
+URL: https://lavka.pokemonbattle.ru/payments
+Method: POST
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "cda0b41948f9b916f6b81b38144466d4",
+    "Content-Type": "application/json",
+    "Content-Length": "181"
+}
+Body: {
+    "order_type": "premium",
+    "details": {
+        "card_number": "645406789855",
+        "secure_code": "56456",
+        "card_name": "TEST_VALID_CARD",
+        "card_cvv": "125",
+        "card_actual": "12/27",
+        "days": 365
+    }
+}
+
+=== RESPONSE ===
+Status Code: 400
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Tue, 09 Dec 2025 22:52:17 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "75",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "886845558b4f8d4b576fbe003368d06a"
+}
+Body: {
+    "status": "error",
+    "message": "Лимит запросов превышен"
+}

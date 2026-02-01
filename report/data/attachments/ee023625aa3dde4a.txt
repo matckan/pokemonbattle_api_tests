@@ -1,0 +1,26 @@
+=== REQUEST ===
+URL: https://api.pokemonbattle.ru/v2/trainers/9999999999
+Method: GET
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive"
+}
+Body: No body
+
+=== RESPONSE ===
+Status Code: 404
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Tue, 09 Dec 2025 22:52:34 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "66",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "2aa26ec37b5cd68f42ae67faa5c1a304"
+}
+Body: {
+    "status": "error",
+    "message": "Тренер отсутствует"
+}

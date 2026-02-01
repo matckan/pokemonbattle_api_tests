@@ -1,0 +1,39 @@
+=== REQUEST ===
+URL: https://lavka.pokemonbattle.ru/payments
+Method: POST
+Headers: {
+    "User-Agent": "python-requests/2.32.5",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "*/*",
+    "Connection": "keep-alive",
+    "trainer_token": "cda0b41948f9b916f6b81b38144466d4",
+    "Content-Type": "application/json",
+    "Content-Length": "188"
+}
+Body: {
+    "order_type": "premium",
+    "details": {
+        "card_number": "4111 1111 1111 1111",
+        "secure_code": "56456",
+        "card_name": "TEST_VALID_CARD",
+        "card_cvv": "300",
+        "card_actual": "12/27",
+        "days": 365
+    }
+}
+
+=== RESPONSE ===
+Status Code: 400
+Headers: {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Tue, 09 Dec 2025 22:49:51 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "90",
+    "Connection": "keep-alive",
+    "charset": "utf-8",
+    "trace_id": "47ef6f5ca525855cc18154cc3c6fd8ef"
+}
+Body: {
+    "status": "error",
+    "message": "Недостаточно средств для оплаты"
+}
