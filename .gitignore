@@ -7,4 +7,6 @@ __pycache__/
 allure-results/
 allure-report/
 report.zip
-
+report/
+.DS_Store
+.env
